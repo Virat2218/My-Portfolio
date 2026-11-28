@@ -26,8 +26,8 @@
   --border-strong: rgba(0, 255, 65, 0.65);
 
   /* Status Colors */
-  --status-closed-bg: rgba(0, 255, 65, 0.1);
-  --status-closed-border: rgba(0, 255, 65, 0.42);
+  --status-open-bg: rgba(0, 255, 65, 0.14);
+  --status-open-border: rgba(0, 255, 65, 0.52);
   --error-text: #ff7b7b;
   --error-border: rgba(255, 107, 107, 0.6);
 
@@ -1024,12 +1024,15 @@ textarea {
   gap: 0.35rem;
   padding: 0.22rem 0.62rem;
   border-radius: 999px;
-  border: 1px solid var(--status-closed-border);
-  background: var(--status-closed-bg);
-  color: #8aff9f;
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 600;
+}
+
+.pr-status-open {
+  border: 1px solid var(--status-open-border);
+  background: var(--status-open-bg);
+  color: var(--accent);
 }
 
 .pr-title {

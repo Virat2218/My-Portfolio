@@ -7,7 +7,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 import {
   ExternalLinkIcon,
   GitHubIcon,
-  GitPullRequestClosedIcon,
+  GitPullRequestIcon,
   TerminalIcon,
 } from './Icons';
 
@@ -25,7 +25,7 @@ export default function ContributionsSection() {
         <div className="section-header">
           <span className="section-kicker">// 03 · Open-Source Contributions</span>
           <h2 id="contributions-heading" className="section-title">
-            S&amp;AI C Programming Repository
+            10 Active Open-Source Pull Requests
           </h2>
           <p className="section-subtitle">
             {openSourceSummary.summaryNote}
@@ -41,26 +41,26 @@ export default function ContributionsSection() {
           <div>
             <div className="oss-cmd-line">
               <TerminalIcon size={15} />
-              <span>$ gh pr list --repo {openSourceSummary.repoName} --state closed</span>
+              <span>$ gh pr list --repo {openSourceSummary.repoName} --state open</span>
             </div>
             <p className="oss-counter-headline">
-              <span>{openSourceSummary.totalPRs} Pull Requests</span> |{' '}
-              <span>{openSourceSummary.closedPRs} Closed</span>
+              <span>{openSourceSummary.openPRs} Pull Requests</span> |{' '}
+              <span>{openSourceSummary.openPRs} OPEN</span>
             </p>
             <p className="oss-banner-desc">
-              10 unique C programming contributions (tasks R48-T041 through R48-T050) submitted to{' '}
-              <strong>{openSourceSummary.repoName}</strong>. Every pull request below is closed and
-              links directly to its GitHub PR page.
+              10 active C programming pull requests (tasks R48-T041 through R48-T050) currently open
+              in <strong>{openSourceSummary.repoName}</strong>. Each card links directly to its
+              GitHub pull request page.
             </p>
           </div>
 
           <div className="oss-counter-box">
             <div
               className="oss-led-meter"
-              aria-label="10 out of 10 closed contributions completed"
+              aria-label="10 active open pull requests"
             >
               <span className="oss-led-label">
-                CLOSED_CONTRIBUTIONS: {openSourceSummary.closedPRs} / {openSourceSummary.totalPRs}
+                OPEN_PULL_REQUESTS: {openSourceSummary.openPRs} / {openSourceSummary.totalPRs}
               </span>
               <div className="oss-led-bars" aria-hidden="true">
                 {openSourceContributions.map((item) => (
@@ -82,7 +82,7 @@ export default function ContributionsSection() {
           </div>
         </div>
 
-        {/* All 10 Unique Contributions */}
+        {/* All 10 Active OPEN Pull Requests */}
         <div className="pr-grid">
           {openSourceContributions.map((pr) => (
             <article key={pr.taskId} className="pr-card">
@@ -91,8 +91,8 @@ export default function ContributionsSection() {
                   <span className="pr-task-id">{pr.taskId}</span>
                   <span className="pr-number">PR #{pr.prNumber}</span>
                 </div>
-                <span className="pr-status-pill">
-                  <GitPullRequestClosedIcon size={13} />
+                <span className="pr-status-pill pr-status-open">
+                  <GitPullRequestIcon size={13} />
                   <span>{pr.status}</span>
                 </span>
               </div>

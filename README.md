@@ -9,7 +9,7 @@ A modern, responsive, cyberpunk-styled personal developer portfolio built with *
 - **Six Complete Sections**:
   1. **Hero & About Me** — Animated terminal role display, interactive developer terminal visual, and direct GitHub / LinkedIn / Projects actions.
   2. **Technical Skills** — Developing skills grouped across Programming, AI & Machine Learning, Web Development, Tools & Technologies, and Cybersecurity (without arbitrary percentage ratings).
-  3. **S&AI Open-Source Contributions** — Green terminal-style counter displaying `10 Pull Requests | 10 Closed` alongside all 10 unique closed PRs (`R48-T041` to `R48-T050`) linking directly to `S-AI-Projects/c`.
+  3. **S&AI Open-Source Contributions** — Green terminal-style counter displaying `10 Active Open-Source Pull Requests` (`10 OPEN`) alongside all 10 active PRs (`R48-T041` to `R48-T050`, `#112`–`#121`) linking directly to `S-AI-Projects/c`.
   4. **My Projects** — Cards for *IssueScout*, *TrustShield AI*, *Groq Playground*, *Perplexity Explorer*, *LLM Tokenization Explorer*, and *MiniGit* with accurate descriptions and GitHub links.
   5. **Education & Achievements** — B.Tech CSE (AI & ML) at Newton School of Technology (Ajeenkya DY Patil University, ADYPU), Pune, Maharashtra, India, and verified open-source experience.
   6. **Contact Me** — Clickable Email (with one-click copy), GitHub, LinkedIn, and a transparent `mailto:` contact form that clearly states there is no backend server.

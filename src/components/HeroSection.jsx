@@ -123,7 +123,7 @@ export default function HeroSection() {
                 <strong>Goal:</strong> {personalInfo.careerGoal}
               </span>
               <span className="meta-pill">
-                <strong>S&amp;AI OSS:</strong> {openSourceSummary.totalPRs} PRs ({openSourceSummary.closedPRs} Closed)
+                <strong>S&amp;AI OSS:</strong> {openSourceSummary.openPRs} Open PRs
               </span>
             </div>
           </div>
@@ -207,7 +207,7 @@ export default function HeroSection() {
                   <span className="term-comment"># S&amp;AI C Programming Repository</span>{'\n'}
                   <span className="term-key">REPOSITORY</span>  : S-AI-Projects/c{'\n'}
                   <span className="term-key">PULL_REQS</span>   : 10 unique PRs (#112..#121){'\n'}
-                  <span className="term-key">PR_STATUS</span>   : 10 Closed{'\n'}
+                  <span className="term-key">PR_STATUS</span>   : 10 OPEN{'\n'}
                   <span className="term-key">TASK_RANGE</span>  : R48-T041 -&gt; R48-T050{'\n'}
                   <span className="term-key">FOCUS</span>       : C logic, memory safety, tests{'\n'}
                   <span className="term-prompt">&gt;</span> <span className="term-val">Ready for next engineering challenge.</span>

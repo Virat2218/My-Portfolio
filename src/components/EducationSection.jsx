@@ -4,7 +4,7 @@ import {
   openSourceAchievements,
 } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import { GitPullRequestClosedIcon, GraduationCapIcon } from './Icons';
+import { GitPullRequestIcon, GraduationCapIcon } from './Icons';
 
 export default function EducationSection() {
   const [sectionRef, isVisible] = useScrollReveal();
@@ -71,7 +71,7 @@ export default function EducationSection() {
           <article className="edu-panel" aria-labelledby="oss-highlights-title">
             <div className="edu-panel-header">
               <span className="edu-icon-box" aria-hidden="true">
-                <GitPullRequestClosedIcon size={21} />
+                <GitPullRequestIcon size={21} />
               </span>
               <div>
                 <h3 id="oss-highlights-title" className="edu-panel-title">
