@@ -194,7 +194,8 @@ export const openSourceContributions = [
     taskId: 'R48-T041',
     prNumber: 112,
     prType: 'docs(darts)',
-    title: 'Darts — Canonical-Case Decisions & Maintenance Guide',
+    title: 'Darts',
+    subtitle: 'Canonical-Case Decisions & Maintenance Guide',
     url: 'https://github.com/S-AI-Projects/c/pull/112',
     status: 'OPEN',
     changesMade:
@@ -206,7 +207,8 @@ export const openSourceContributions = [
     taskId: 'R48-T042',
     prNumber: 113,
     prType: 'docs(linked-list)',
-    title: 'Linked List — Reproducible Test-Generation Path',
+    title: 'Linked List',
+    subtitle: 'Reproducible Test-Generation Path',
     url: 'https://github.com/S-AI-Projects/c/pull/113',
     status: 'OPEN',
     changesMade:
@@ -218,7 +220,8 @@ export const openSourceContributions = [
     taskId: 'R48-T043',
     prNumber: 114,
     prType: 'docs(variable-length-quantity)',
-    title: 'Variable Length Quantity — Mutant Regression & Hints',
+    title: 'Variable Length Quantity',
+    subtitle: 'Mutant Regression Analysis & Hints',
     url: 'https://github.com/S-AI-Projects/c/pull/114',
     status: 'OPEN',
     changesMade:
@@ -230,7 +233,8 @@ export const openSourceContributions = [
     taskId: 'R48-T044',
     prNumber: 115,
     prType: 'refactor(crypto-square)',
-    title: 'Crypto Square — Clarify mstrlen State & Invariant',
+    title: 'Crypto Square',
+    subtitle: 'Clarify mstrlen State & Invariant',
     url: 'https://github.com/S-AI-Projects/c/pull/115',
     status: 'OPEN',
     changesMade:
@@ -242,7 +246,8 @@ export const openSourceContributions = [
     taskId: 'R48-T045',
     prNumber: 116,
     prType: 'docs(clock)',
-    title: 'Clock — normalize_clock Complexity & Scaling Bounds',
+    title: 'Clock',
+    subtitle: 'normalize_clock Complexity & Scaling Bounds',
     url: 'https://github.com/S-AI-Projects/c/pull/116',
     status: 'OPEN',
     changesMade:
@@ -254,7 +259,8 @@ export const openSourceContributions = [
     taskId: 'R48-T046',
     prNumber: 117,
     prType: 'docs(run-length-encoding)',
-    title: 'Run Length Encoding — Two-Pass vs. Dynamic Buffer Study',
+    title: 'Run Length Encoding',
+    subtitle: 'Two-Pass vs. Dynamic Buffer Study',
     url: 'https://github.com/S-AI-Projects/c/pull/117',
     status: 'OPEN',
     changesMade:
@@ -266,7 +272,8 @@ export const openSourceContributions = [
     taskId: 'R48-T047',
     prNumber: 118,
     prType: 'docs(nucleotide-count)',
-    title: 'Nucleotide Count — C Memory Ownership & Micro-Example',
+    title: 'Nucleotide Count',
+    subtitle: 'C Memory Ownership & Micro-Example',
     url: 'https://github.com/S-AI-Projects/c/pull/118',
     status: 'OPEN',
     changesMade:
@@ -278,7 +285,8 @@ export const openSourceContributions = [
     taskId: 'R48-T048',
     prNumber: 119,
     prType: 'docs(word-count)',
-    title: 'Word Count — File-Role Map & Metadata Path Validation',
+    title: 'Word Count',
+    subtitle: 'File-Role Map & Metadata Path Validation',
     url: 'https://github.com/S-AI-Projects/c/pull/119',
     status: 'OPEN',
     changesMade:
@@ -290,7 +298,8 @@ export const openSourceContributions = [
     taskId: 'R48-T049',
     prNumber: 120,
     prType: 'test(zebra-puzzle)',
-    title: 'Zebra Puzzle — Isolated Scratch-Copy Test Runner',
+    title: 'Zebra Puzzle',
+    subtitle: 'Isolated Scratch-Copy Test Runner',
     url: 'https://github.com/S-AI-Projects/c/pull/120',
     status: 'OPEN',
     changesMade:
@@ -302,7 +311,8 @@ export const openSourceContributions = [
     taskId: 'R48-T050',
     prNumber: 121,
     prType: 'docs(isogram)',
-    title: 'Isogram — Subtle Contract Cases & Decision Table',
+    title: 'Isogram',
+    subtitle: 'Subtle Contract Cases & Decision Table',
     url: 'https://github.com/S-AI-Projects/c/pull/121',
     status: 'OPEN',
     changesMade:

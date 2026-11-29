@@ -22,9 +22,12 @@ export default function EducationSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 05 · Education &amp; Verified Milestones</span>
+          <div className="section-kicker">
+            <span className="section-index">04</span>
+            <span>Credentials</span>
+          </div>
           <h2 id="education-heading" className="section-title">
-            Academic Background &amp; Proof-Backed Achievements
+            Education &amp; Achievements
           </h2>
           <p className="section-subtitle">
             Undergraduate Computer Science (AI &amp; ML) curriculum paired with dated,
@@ -84,9 +87,9 @@ export default function EducationSection() {
               </span>
               <div>
                 <h3 id="achievements-panel-title" className="edu-panel-title">
-                  Verified Achievements &amp; Milestones
+                  Achievements &amp; Milestones
                 </h3>
-                <p className="edu-panel-sub">Dated · Publicly Verifiable Proof Links</p>
+                <p className="edu-panel-sub">Dated · Public Verification Links</p>
               </div>
             </div>
 

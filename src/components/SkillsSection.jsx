@@ -30,13 +30,16 @@ export default function SkillsSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 02 · Technical Skills</span>
+          <div className="section-kicker">
+            <span className="section-index">01</span>
+            <span>Technical Skills</span>
+          </div>
           <h2 id="skills-heading" className="section-title">
-            Verified Stack &amp; Applied Experience
+            Core Technologies &amp; Engineering Stack
           </h2>
           <p className="section-subtitle">
-            Every technology listed below is backed by code in this portfolio. Select any skill
-            chip to inspect the corresponding GitHub repository or S&amp;AI pull request directly.
+            Every skill below is backed by code in this portfolio. Select any chip to inspect the
+            corresponding GitHub repository or S&amp;AI pull request directly.
           </p>
         </div>
 

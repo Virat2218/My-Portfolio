@@ -53,7 +53,7 @@ export default function HeroSection() {
         <div>
           <div className="hero-status">
             <span className="status-dot" aria-hidden="true" />
-            <span>B.TECH CSE (AI &amp; ML) // PUNE, INDIA</span>
+            <span>B.Tech CSE (AI &amp; ML) · Pune, India</span>
           </div>
 
           <h1 id="hero-heading" className="hero-title">
@@ -263,10 +263,10 @@ export default function HeroSection() {
               <circle cx="19" cy="28" r="2.5" fill="#00FF41" />
             </svg>
             <div>
-              <p className="hud-meta-title">Active Learning Trajectory</p>
-              <p className="hud-meta-main">AI Systems · C Foundations · Security</p>
+              <p className="hud-meta-title">Engineering Focus</p>
+              <p className="hud-meta-main">C Systems · LLM Tooling · Security</p>
               <p className="hud-meta-sub">
-                Learning by building interactive LLM tools, analyzing security signals, and contributing to open-source C exercises.
+                Building browser-native LLM diagnostics, web threat analyzers, and automated C/Python verification harnesses.
               </p>
             </div>
           </div>

@@ -86,13 +86,16 @@ export default function ContactSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 06 · Contact Me</span>
+          <div className="section-kicker">
+            <span className="section-index">05</span>
+            <span>Contact</span>
+          </div>
           <h2 id="contact-heading" className="section-title">
-            Let&rsquo;s Connect &amp; Collaborate
+            Get in Touch
           </h2>
           <p className="section-subtitle">
-            Interested in AI/ML projects, open-source collaboration, or connecting with a fellow
-            developer? Reach out directly via email, GitHub, or LinkedIn.
+            Open to AI/ML Engineering and Software Engineering internship opportunities, open-source
+            collaboration, and technical discussions.
           </p>
         </div>
 

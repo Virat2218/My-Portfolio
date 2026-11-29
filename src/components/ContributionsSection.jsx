@@ -23,7 +23,10 @@ export default function ContributionsSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 03 · S&amp;AI Open-Source Contributions</span>
+          <div className="section-kicker">
+            <span className="section-index">02</span>
+            <span>Open-Source Contributions</span>
+          </div>
           <h2 id="contributions-heading" className="section-title">
             10 Active Open-Source Pull Requests
           </h2>
@@ -118,7 +121,10 @@ export default function ContributionsSection() {
                 </span>
               </div>
 
-              <h3 className="pr-title">{pr.title}</h3>
+              <div className="pr-heading-group">
+                <h3 className="pr-title">{pr.title}</h3>
+                <p className="pr-subtitle">{pr.subtitle}</p>
+              </div>
 
               <dl className="pr-details-list">
                 <div className="pr-detail-block">

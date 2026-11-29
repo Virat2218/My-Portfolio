@@ -20,14 +20,16 @@ export default function ProjectsSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 04 · Engineering Projects</span>
+          <div className="section-kicker">
+            <span className="section-index">03</span>
+            <span>Projects</span>
+          </div>
           <h2 id="projects-heading" className="section-title">
-            Verified Builds in AI Tooling, LLMs &amp; Security
+            Selected Engineering Projects
           </h2>
           <p className="section-subtitle">
-            Original solo repositories are prioritized first, followed by collaborative fork
-            contributions with explicit individual scope, problem framing, architecture, and
-            verified tech stacks.
+            Original solo builds prioritized first, followed by collaborative fork contributions
+            with explicit problem framing, system architecture, individual scope, and tech stacks.
           </p>
         </div>
 
