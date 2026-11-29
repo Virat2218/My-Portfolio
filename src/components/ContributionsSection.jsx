@@ -23,7 +23,7 @@ export default function ContributionsSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 03 · Open-Source Contributions</span>
+          <span className="section-kicker">// 03 · S&amp;AI Open-Source Contributions</span>
           <h2 id="contributions-heading" className="section-title">
             10 Active Open-Source Pull Requests
           </h2>
@@ -41,16 +41,25 @@ export default function ContributionsSection() {
           <div>
             <div className="oss-cmd-line">
               <TerminalIcon size={15} />
-              <span>$ gh pr list --repo {openSourceSummary.repoName} --state open</span>
+              <span>$ gh pr list --repo {openSourceSummary.repoName} --author Virat2218 --state open</span>
             </div>
             <p className="oss-counter-headline">
               <span>{openSourceSummary.openPRs} Pull Requests</span> |{' '}
               <span>{openSourceSummary.openPRs} OPEN</span>
             </p>
             <p className="oss-banner-desc">
-              10 active C programming pull requests (tasks R48-T041 through R48-T050) currently open
-              in <strong>{openSourceSummary.repoName}</strong>. Each card links directly to its
-              GitHub pull request page.
+              All 10 active submissions (<code>R48-T041</code>–<code>R48-T050</code>, PRs{' '}
+              <code>#112</code>–<code>#121</code>) in{' '}
+              <a
+                href={openSourceSummary.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-accent-link"
+              >
+                {openSourceSummary.repoName}
+              </a>
+              . Each entry details the verified files changed and the technical rationale behind the
+              work.
             </p>
           </div>
 
@@ -69,20 +78,31 @@ export default function ContributionsSection() {
               </div>
             </div>
 
-            <a
-              href={openSourceSummary.repoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-secondary"
-            >
-              <GitHubIcon size={17} />
-              <span>View {openSourceSummary.repoName}</span>
-              <ExternalLinkIcon size={14} />
-            </a>
+            <div className="oss-banner-actions">
+              <a
+                href={openSourceSummary.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-secondary"
+              >
+                <GitHubIcon size={17} />
+                <span>Repository: {openSourceSummary.repoName}</span>
+                <ExternalLinkIcon size={14} />
+              </a>
+              <a
+                href={openSourceSummary.authorPullsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost"
+              >
+                <span>All PRs by @Virat2218</span>
+                <ExternalLinkIcon size={14} />
+              </a>
+            </div>
           </div>
         </div>
 
-        {/* All 10 Active OPEN Pull Requests */}
+        {/* All 10 Active OPEN Pull Requests with Structured 3-Part Breakdown */}
         <div className="pr-grid">
           {openSourceContributions.map((pr) => (
             <article key={pr.taskId} className="pr-card">
@@ -90,6 +110,7 @@ export default function ContributionsSection() {
                 <div className="pr-ids">
                   <span className="pr-task-id">{pr.taskId}</span>
                   <span className="pr-number">PR #{pr.prNumber}</span>
+                  <span className="pr-type-chip">{pr.prType}</span>
                 </div>
                 <span className="pr-status-pill pr-status-open">
                   <GitPullRequestIcon size={13} />
@@ -98,25 +119,28 @@ export default function ContributionsSection() {
               </div>
 
               <h3 className="pr-title">{pr.title}</h3>
-              <p className="pr-description">{pr.description}</p>
+
+              <dl className="pr-details-list">
+                <div className="pr-detail-block">
+                  <dt className="pr-detail-label">Changes Made</dt>
+                  <dd className="pr-detail-text">{pr.changesMade}</dd>
+                </div>
+                <div className="pr-detail-block">
+                  <dt className="pr-detail-label">Technical Rationale</dt>
+                  <dd className="pr-detail-text">{pr.technicalRationale}</dd>
+                </div>
+              </dl>
 
               <div className="pr-card-footer">
-                <div className="pr-tags" aria-label="Focus areas">
-                  {pr.focusTags.map((tag) => (
-                    <span key={tag} className="pr-tag">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-
+                <span className="pr-repo-ref">{openSourceSummary.repoName}</span>
                 <a
                   href={pr.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="pr-link"
-                  aria-label={`Open ${pr.title} pull request #${pr.prNumber} on GitHub`}
+                  aria-label={`Inspect ${pr.taskId} pull request #${pr.prNumber} (${pr.title}) on GitHub`}
                 >
-                  <span>PR #{pr.prNumber}</span>
+                  <span>Inspect PR #{pr.prNumber}</span>
                   <ExternalLinkIcon size={14} />
                 </a>
               </div>

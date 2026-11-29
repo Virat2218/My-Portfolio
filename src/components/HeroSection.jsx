@@ -117,10 +117,10 @@ export default function HeroSection() {
             </div>
             <div className="about-meta-row">
               <span className="meta-pill">
-                <strong>Program:</strong> First-Year B.Tech CSE (AI &amp; ML)
+                <strong>Program:</strong> B.Tech CSE (AI &amp; ML) · Class of {personalInfo.expectedGraduation}
               </span>
               <span className="meta-pill">
-                <strong>Goal:</strong> {personalInfo.careerGoal}
+                <strong>Target:</strong> {personalInfo.careerGoal}
               </span>
               <span className="meta-pill">
                 <strong>S&amp;AI OSS:</strong> {openSourceSummary.openPRs} Open PRs
@@ -184,7 +184,8 @@ export default function HeroSection() {
                   {'  '}<span className="term-key">&quot;major&quot;</span>: <span className="term-val">&quot;CSE (AI &amp; ML)&quot;</span>,{'\n'}
                   {'  '}<span className="term-key">&quot;institution&quot;</span>: <span className="term-val">&quot;Newton School of Technology&quot;</span>,{'\n'}
                   {'  '}<span className="term-key">&quot;university&quot;</span>: <span className="term-val">&quot;ADYPU, Pune, India&quot;</span>,{'\n'}
-                  {'  '}<span className="term-key">&quot;career_goal&quot;</span>: <span className="term-val">&quot;Aspiring AI Engineer&quot;</span>,{'\n'}
+                  {'  '}<span className="term-key">&quot;graduation&quot;</span>: <span className="term-val">&quot;2030 (Expected)&quot;</span>,{'\n'}
+                  {'  '}<span className="term-key">&quot;target_roles&quot;</span>: <span className="term-val">&quot;AI/ML &amp; SWE Internships&quot;</span>,{'\n'}
                   {'  '}<span className="term-key">&quot;interests&quot;</span>: [{'\n'}
                   {'    '}<span className="term-val">&quot;AI &amp; ML&quot;</span>, <span className="term-val">&quot;LLMs&quot;</span>,{'\n'}
                   {'    '}<span className="term-val">&quot;Cybersecurity&quot;</span>, <span className="term-val">&quot;Open Source&quot;</span>{'\n'}

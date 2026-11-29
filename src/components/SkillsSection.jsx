@@ -4,6 +4,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 import {
   CodeIcon,
   CpuIcon,
+  ExternalLinkIcon,
   GlobeIcon,
   ShieldIcon,
   TerminalIcon,
@@ -31,16 +32,15 @@ export default function SkillsSection() {
         <div className="section-header">
           <span className="section-kicker">// 02 · Technical Skills</span>
           <h2 id="skills-heading" className="section-title">
-            Developing Stack &amp; Core Focus Areas
+            Verified Stack &amp; Applied Experience
           </h2>
           <p className="section-subtitle">
-            Skills I am actively building as a first-year CSE (AI &amp; ML) student through coursework,
-            hands-on projects, and open-source C contributions — focused on real practice rather than
-            arbitrary percentage ratings.
+            Every technology listed below is backed by code in this portfolio. Select any skill
+            chip to inspect the corresponding GitHub repository or S&amp;AI pull request directly.
           </p>
         </div>
 
-        <div className="skills-grid">
+        <div className="skills-grid skills-grid-two-col">
           {skillCategories.map((category) => {
             const IconComponent = categoryIconMap[category.icon] || CodeIcon;
             return (
@@ -55,10 +55,20 @@ export default function SkillsSection() {
                 <h3 className="skill-card-title">{category.title}</h3>
                 <p className="skill-card-summary">{category.summary}</p>
 
-                <ul className="skill-chip-list" aria-label={`${category.title} skills`}>
+                <ul className="skill-chip-list" aria-label={`${category.title} verified skills`}>
                   {category.skills.map((skill) => (
-                    <li key={skill} className="skill-chip">
-                      {skill}
+                    <li key={skill.name}>
+                      <a
+                        href={skill.proofUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="skill-chip skill-chip-link"
+                        aria-label={`${skill.name} — verify applied work: ${skill.proofLabel} (opens in new tab)`}
+                        title={skill.proofLabel}
+                      >
+                        <span>{skill.name}</span>
+                        <ExternalLinkIcon size={12} className="skill-chip-icon" />
+                      </a>
                     </li>
                   ))}
                 </ul>

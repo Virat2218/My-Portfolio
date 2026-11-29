@@ -1708,10 +1708,16 @@ textarea {
   }
 
   .skills-grid,
+  .skills-grid-two-col,
   .pr-grid,
   .projects-grid,
+  .projects-grid-detailed,
   .edu-grid {
     grid-template-columns: 1fr;
+  }
+
+  .oss-banner-actions {
+    justify-content: flex-start;
   }
 
   .focus-list {

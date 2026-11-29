@@ -7,11 +7,11 @@ A modern, responsive, cyberpunk-styled personal developer portfolio built with *
 - **Deep Black & Matrix Green Aesthetic** (`#050505` background, `#00FF41` primary accent, dark-green surface accents, subtle cyber grid, accessible contrast, and `prefers-reduced-motion` support).
 - **Centralized Data Architecture**: All personal details, skills, S&AI open-source pull requests, projects, education, and contact links live in [`src/data/portfolioData.js`](src/data/portfolioData.js) for quick editing.
 - **Six Complete Sections**:
-  1. **Hero & About Me** — Animated terminal role display, interactive developer terminal visual, and direct GitHub / LinkedIn / Projects actions.
-  2. **Technical Skills** — Developing skills grouped across Programming, AI & Machine Learning, Web Development, Tools & Technologies, and Cybersecurity (without arbitrary percentage ratings).
-  3. **S&AI Open-Source Contributions** — Green terminal-style counter displaying `10 Active Open-Source Pull Requests` (`10 OPEN`) alongside all 10 active PRs (`R48-T041` to `R48-T050`, `#112`–`#121`) linking directly to `S-AI-Projects/c`.
-  4. **My Projects** — Cards for *IssueScout*, *TrustShield AI*, *Groq Playground*, *Perplexity Explorer*, *LLM Tokenization Explorer*, and *MiniGit* with accurate descriptions and GitHub links.
-  5. **Education & Achievements** — B.Tech CSE (AI & ML) at Newton School of Technology (Ajeenkya DY Patil University, ADYPU), Pune, Maharashtra, India, and verified open-source experience.
+  1. **Hero & About Me** — Concise 4-sentence bio with target roles (AI/ML & SWE internships), animated terminal role display, interactive developer terminal visual, and direct GitHub / LinkedIn / Projects actions.
+  2. **Technical Skills** — Evidence-linked skill chips grouped across Languages, AI & LLMs, Web Development, and Security, Testing & Tools; every chip links directly to a verified GitHub repository or S&AI pull request.
+  3. **S&AI Open-Source Contributions** — Green terminal-style counter displaying `10 Active Open-Source Pull Requests` (`10 OPEN`) alongside all 10 active PRs (`R48-T041`–`R48-T050`, `#112`–`#121`) with verified Changes Made and Technical Rationale breakdowns.
+  4. **Engineering Projects** — Structured 5-field cards (Problem Statement, Solution Architecture, My Role, Tech Stack, and GitHub/Live links) for *IssueScout*, *Groq Playground*, *Perplexity Explorer*, *LLM Tokenization Explorer*, and *TrustShield AI*.
+  5. **Education & Verified Milestones** — B.Tech CSE (AI & ML) at Newton School of Technology (Ajeenkya DY Patil University, ADYPU), Pune (Class of 2030), paired with dated, proof-linked achievements.
   6. **Contact Me** — Clickable Email (with one-click copy), GitHub, LinkedIn, and a transparent `mailto:` contact form that clearly states there is no backend server.
 
 ## Project Structure

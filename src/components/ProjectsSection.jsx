@@ -5,6 +5,7 @@ import {
   ExternalLinkIcon,
   FolderCodeIcon,
   GitHubIcon,
+  GlobeIcon,
 } from './Icons';
 
 export default function ProjectsSection() {
@@ -19,50 +20,92 @@ export default function ProjectsSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 04 · Selected Projects</span>
+          <span className="section-kicker">// 04 · Engineering Projects</span>
           <h2 id="projects-heading" className="section-title">
-            Practical Builds in AI, LLMs &amp; Security
+            Verified Builds in AI Tooling, LLMs &amp; Security
           </h2>
           <p className="section-subtitle">
-            Hands-on projects exploring open-source discovery, cybersecurity risk analysis,
-            LLM inference, language-model internals, and version-control fundamentals.
+            Original solo repositories are prioritized first, followed by collaborative fork
+            contributions with explicit individual scope, problem framing, architecture, and
+            verified tech stacks.
           </p>
         </div>
 
-        <div className="projects-grid">
+        <div className="projects-grid projects-grid-detailed">
           {projects.map((project) => (
             <article key={project.id} className="project-card">
               <div className="project-card-top">
                 <span className="project-folder-icon" aria-hidden="true">
                   <FolderCodeIcon size={19} />
                 </span>
-                <span className="project-category">{project.category}</span>
+                <span
+                  className={`project-category${
+                    project.ownershipBadge.includes('Fork') ? ' project-category-fork' : ''
+                  }`}
+                >
+                  {project.ownershipBadge}
+                </span>
               </div>
 
               <h3 className="project-name">{project.name}</h3>
-              <p className="project-desc">{project.description}</p>
 
-              {project.note && <p className="project-note">{project.note}</p>}
+              <dl className="project-spec-list">
+                <div className="project-spec-block">
+                  <dt className="project-spec-label">Problem Statement</dt>
+                  <dd className="project-spec-text">{project.problemStatement}</dd>
+                </div>
 
-              <ul className="project-tags" aria-label={`${project.name} technologies`}>
-                {project.tags.map((tag) => (
-                  <li key={tag} className="project-tag">
-                    {tag}
-                  </li>
-                ))}
-              </ul>
+                <div className="project-spec-block">
+                  <dt className="project-spec-label">Solution Architecture</dt>
+                  <dd className="project-spec-text">{project.solutionArchitecture}</dd>
+                </div>
 
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-secondary project-action"
-                aria-label={`View ${project.name} repository on GitHub`}
-              >
-                <GitHubIcon size={17} />
-                <span>View on GitHub</span>
-                <ExternalLinkIcon size={14} />
-              </a>
+                <div className="project-spec-block">
+                  <dt className="project-spec-label">My Role &amp; Contribution</dt>
+                  <dd className="project-spec-text">{project.myRole}</dd>
+                </div>
+
+                <div className="project-spec-block">
+                  <dt className="project-spec-label">Tech Stack</dt>
+                  <dd className="project-spec-tags-wrap">
+                    <ul className="project-tags" aria-label={`${project.name} tech stack`}>
+                      {project.techStack.map((tech) => (
+                        <li key={tech} className="project-tag">
+                          {tech}
+                        </li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              </dl>
+
+              <div className="project-actions-row">
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary project-action"
+                  aria-label={`View ${project.name} GitHub repository`}
+                >
+                  <GitHubIcon size={17} />
+                  <span>GitHub Repo</span>
+                  <ExternalLinkIcon size={14} />
+                </a>
+
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-ghost project-live-btn"
+                    aria-label={`Open live deployment of ${project.name}`}
+                  >
+                    <GlobeIcon size={16} />
+                    <span>Live Demo</span>
+                    <ExternalLinkIcon size={14} />
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>

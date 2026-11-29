@@ -1,10 +1,14 @@
 import React from 'react';
 import {
   educationDetails,
-  openSourceAchievements,
+  verifiedAchievements,
 } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import { GitPullRequestIcon, GraduationCapIcon } from './Icons';
+import {
+  ExternalLinkIcon,
+  GitPullRequestIcon,
+  GraduationCapIcon,
+} from './Icons';
 
 export default function EducationSection() {
   const [sectionRef, isVisible] = useScrollReveal();
@@ -18,13 +22,13 @@ export default function EducationSection() {
     >
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// 05 · Education &amp; Milestones</span>
+          <span className="section-kicker">// 05 · Education &amp; Verified Milestones</span>
           <h2 id="education-heading" className="section-title">
-            Academic Foundation &amp; Open-Source Experience
+            Academic Background &amp; Proof-Backed Achievements
           </h2>
           <p className="section-subtitle">
-            Combining university coursework in Computer Science &amp; AI/ML with practical
-            open-source C programming and collaborative Git workflows.
+            Undergraduate Computer Science (AI &amp; ML) curriculum paired with dated,
+            publicly verifiable open-source and hackathon milestones.
           </p>
         </div>
 
@@ -39,7 +43,7 @@ export default function EducationSection() {
                 <h3 id="edu-card-title" className="edu-panel-title">
                   Education
                 </h3>
-                <p className="edu-panel-sub">Undergraduate Program</p>
+                <p className="edu-panel-sub">Undergraduate Degree · Class of {educationDetails.expectedGraduation}</p>
               </div>
             </div>
 
@@ -52,7 +56,12 @@ export default function EducationSection() {
                 <br />
                 {educationDetails.location}
               </p>
-              <span className="standing-badge">{educationDetails.standing}</span>
+              <div className="edu-badge-row">
+                <span className="standing-badge">{educationDetails.standing}</span>
+                <span className="standing-badge">
+                  Expected Graduation: {educationDetails.expectedGraduation}
+                </span>
+              </div>
             </div>
 
             <ul className="focus-list" aria-label="Core academic focus areas">
@@ -67,25 +76,38 @@ export default function EducationSection() {
             </ul>
           </article>
 
-          {/* Open-Source Contributions Panel */}
-          <article className="edu-panel" aria-labelledby="oss-highlights-title">
+          {/* Verified Achievements & Milestones Panel */}
+          <article className="edu-panel" aria-labelledby="achievements-panel-title">
             <div className="edu-panel-header">
               <span className="edu-icon-box" aria-hidden="true">
                 <GitPullRequestIcon size={21} />
               </span>
               <div>
-                <h3 id="oss-highlights-title" className="edu-panel-title">
-                  Open-Source Contributions
+                <h3 id="achievements-panel-title" className="edu-panel-title">
+                  Verified Achievements &amp; Milestones
                 </h3>
-                <p className="edu-panel-sub">S&amp;AI C Repository &amp; GitHub Practice</p>
+                <p className="edu-panel-sub">Dated · Publicly Verifiable Proof Links</p>
               </div>
             </div>
 
             <ul className="achievement-list">
-              {openSourceAchievements.map((item) => (
+              {verifiedAchievements.map((item) => (
                 <li key={item.title} className="achievement-item">
-                  <h4 className="achievement-title">{item.title}</h4>
+                  <div className="achievement-top">
+                    <h4 className="achievement-title">{item.title}</h4>
+                    <span className="achievement-date">{item.date}</span>
+                  </div>
                   <p className="achievement-detail">{item.detail}</p>
+                  <a
+                    href={item.proofUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="achievement-proof-link"
+                    aria-label={`${item.proofLabel} for ${item.title} (opens in new tab)`}
+                  >
+                    <span>{item.proofLabel}</span>
+                    <ExternalLinkIcon size={13} />
+                  </a>
                 </li>
               ))}
             </ul>
