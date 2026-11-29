@@ -28,8 +28,9 @@ export default function ProjectsSection() {
             Selected Engineering Projects
           </h2>
           <p className="section-subtitle">
-            Original solo builds prioritized first, followed by collaborative fork contributions
-            with explicit problem framing, system architecture, individual scope, and tech stacks.
+            Original team and solo builds prioritized first, followed by collaborative fork
+            contributions with explicit problem framing, system architecture, individual scope,
+            and tech stacks.
           </p>
         </div>
 

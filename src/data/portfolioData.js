@@ -326,7 +326,7 @@ export const projects = [
   {
     id: 'issuescout',
     name: 'IssueScout',
-    ownershipBadge: 'Original · Solo Project',
+    ownershipBadge: 'Team of 3 · HackDay Project',
     githubUrl: 'https://github.com/Virat2218/issuescout-hackday',
     liveUrl: null,
     problemStatement:
@@ -335,7 +335,7 @@ export const projects = [
       'A Node.js ESM server (server.mjs + Vercel serverless api/ routes) fetches live GitHub activity signals and pairs them with local Qwen/Ollama ranking. A zero-framework JavaScript/HTML/CSS client delivers Skill-Gap Analysis, Repo Health scoring (commits, PRs, and releases without star bias), duplicate detection, Fix Blueprint, PR Generator, and Docker Compose deployment.',
     techStack: ['JavaScript', 'Node.js', 'HTML5', 'CSS3', 'GitHub API', 'Ollama / Qwen', 'Docker', 'Vercel'],
     myRole:
-      'Solo creator and full-stack developer — designed and implemented the Node.js backend, evidence-backed AI match explanations, repository health & difficulty filtering pipeline, 10-test node --test suite, Dockerfile, and Vercel serverless configuration.',
+      'Core developer in a 3-member HackDay team — contributed full-stack work across the Node.js backend, evidence-backed AI match explanations, repository health & difficulty filtering pipeline, 10-test node --test suite, Dockerfile, and Vercel serverless configuration.',
   },
   {
     id: 'groq-playground',
@@ -424,7 +424,7 @@ export const verifiedAchievements = [
     title: 'HackDay 2026 — Built & Shipped IssueScout',
     date: 'October 2026',
     detail:
-      'Designed and built IssueScout, a local-AI GitHub issue matcher with repository health scoring, skill-gap analysis, Docker setup, and 10 automated Node.js tests.',
+      'Collaborated in a 3-member HackDay team to build IssueScout, a local-AI GitHub issue matcher with repository health scoring, skill-gap analysis, Docker setup, and 10 automated Node.js tests.',
     proofLabel: 'View IssueScout Repository',
     proofUrl: 'https://github.com/Virat2218/issuescout-hackday',
   },
